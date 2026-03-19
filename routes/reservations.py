@@ -89,3 +89,5 @@ def cancel_reservation(current_user_id, reservation_id):
     conn.close()
 
     return jsonify({'message': f'Reservation {reservation_id} has been cancelled.'}), 200
+
+    ##
