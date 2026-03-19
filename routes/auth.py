@@ -68,16 +68,3 @@ def login():
         'message': f'Welcome back, {user["name"]}!',
         'token': token
     }), 200
-# ```
-
-# ---
-
-# ### Your folder should now look like this:
-# ```
-# restaurant-api/
-# ├── database.py
-# ├── auth_utils.py
-# ├── routes/
-# │   ├── __init__.py
-# │   └── auth.py
-# └── restaurant.db
